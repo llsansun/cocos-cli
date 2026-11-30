@@ -579,6 +579,22 @@
         "./host/core/scene/scene-process/service/node/prefab-canvas-mutation": {
             "types": "./dist/core/scene/scene-process/service/node/prefab-canvas-mutation.d.ts",
             "default": "./dist/core/scene/scene-process/service/node/prefab-canvas-mutation.js"
+        },
+        "./playtest": {
+            "types": "./dist/lib/playtest/index.d.ts",
+            "default": "./dist/lib/playtest/index.js"
+        },
+        "./playtest/runtime": {
+            "types": "./static/playtest/runtime.d.mts",
+            "default": "./static/playtest/runtime.mjs"
+        },
+        "./playtest/intent": {
+            "types": "./dist/lib/playtest/intent.d.ts",
+            "default": "./dist/lib/playtest/intent.js"
+        },
+        "./playtest/resume": {
+            "types": "./dist/lib/playtest/resume.d.ts",
+            "default": "./dist/lib/playtest/resume.js"
         }
     }
 }

@@ -1,3 +1,5 @@
+import { PlaytestCommand } from './playtest';
+export { PlaytestCommand } from './playtest';
 /**
  * 命令模块导出
  */
@@ -22,7 +24,7 @@ export { PublishCommand } from './publish';
 /**
  * 所有命令类的类型
  */
-export type CommandClass = BuildCommand | McpServerCommand | CreateCommand | MakeCommand | RunCommand | UploadCommand | PublishCommand;
+export type CommandClass = PlaytestCommand | BuildCommand | McpServerCommand | CreateCommand | MakeCommand | RunCommand | UploadCommand | PublishCommand;
 
 /**
  * 命令注册器

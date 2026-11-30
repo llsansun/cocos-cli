@@ -3,7 +3,7 @@ import { initSentry } from './core/base/sentry';
 initSentry();
 
 import { Command } from 'commander';
-import { BuildCommand, McpServerCommand, CommandRegistry, CreateCommand, MakeCommand, RunCommand, UploadCommand, PublishCommand } from './commands';
+import { PlaytestCommand, BuildCommand, McpServerCommand, CommandRegistry, CreateCommand, MakeCommand, RunCommand, UploadCommand, PublishCommand } from './commands';
 import { config } from './display/config';
 
 const program = new Command();
@@ -22,6 +22,7 @@ program.exitOverride();
 
 // 注册命令
 const commandRegistry = new CommandRegistry();
+commandRegistry.register(new PlaytestCommand(program));
 commandRegistry.register(new CreateCommand(program));
 commandRegistry.register(new BuildCommand(program));
 commandRegistry.register(new McpServerCommand(program));

@@ -13,6 +13,7 @@
 - 📦 **Resource Management**: Import/export resources, batch processing
 - ⚡ **Build System**: Multi-platform build support
 - 🖥️ **Simulator Preview**: Build and launch the Cocos simulator from the CLI
+- 🧪 **Structured Playtest**: [Build, replay goals, and iterate Agent source repairs](docs/playtest.md)
 - 🎨 **Interactive Interface**: Wizard-guided operations
 
 ## 📋 Prerequisites
